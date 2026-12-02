@@ -6,7 +6,7 @@
 - **MSSV:** 2A202603872
 - **Lớp:** L3B
 - **Repo bài nộp:** https://github.com/bavuong2005/K5-L3L4-Track2-DAY18-MaiLeBaVuong-2A202603872-Data-Pipelines
-- **Commit được nộp:** *(cập nhật mã commit hash cuối cùng sau khi `git commit`)*
+- **Commit được nộp:** `6a1dcec` (`feat(lab18): complete M1-M5, test logs and individual report`)
 - **Python, hệ điều hành và phiên bản dependency thực tế:** Python 3.11.9, Windows (win32), pytest 8.4.2
 
 ---
