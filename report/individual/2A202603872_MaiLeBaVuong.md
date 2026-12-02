@@ -6,14 +6,14 @@
 - **MSSV:** 2A202603872
 - **Lớp:** L3B
 - **Repo bài nộp:** https://github.com/bavuong2005/K5-L3L4-Track2-DAY18-MaiLeBaVuong-2A202603872-Data-Pipelines
-- **Commit được nộp:** `6a1dcec` (`feat(lab18): complete M1-M5, test logs and individual report`)
+- **Commit được nộp:** `02082a7`
 - **Python, hệ điều hành và phiên bản dependency thực tế:** Python 3.11.9, Windows (win32), pytest 8.4.2
 
 ---
 
 ## 2. Tóm tắt cách làm
 
-Trong Lab 18, tôi hoàn thiện 7 hàm TODO trong [template.py](../../lab/src/template.py) trên bộ dữ liệu tổng hợp LogiX-VN nhằm triển khai và kiểm chứng toàn bộ luồng **OLTP (WAL + Replication Slot) → Transactional Outbox & Event Router → Partitioned Broker → Analytical Sink (Merge vs. Append) → Schema Registry (`BACKWARD`)**:
+Trong Lab 18, hoàn thiện 7 hàm TODO trong [template.py](../../lab/src/template.py) trên bộ dữ liệu tổng hợp LogiX-VN nhằm triển khai và kiểm chứng toàn bộ luồng **OLTP (WAL + Replication Slot) → Transactional Outbox & Event Router → Partitioned Broker → Analytical Sink (Merge vs. Append) → Schema Registry (`BACKWARD`)**:
 
 - **CP0:** Tạo `.venv` với Python 3.11.9, cài `pytest==8.4.2`, xác nhận `check_frozen.py` báo `FROZEN OK: 17/17 protected files match.`, chạy smoke test và đổi tên báo cáo cá nhân.
 - **CP1 (M1 — Delete Visibility):** Đối chiếu nightly batch polling với log-based CDC trên 10 vận đơn seed sau khi cập nhật nhiều trạng thái và xóa cứng 1 vận đơn.
